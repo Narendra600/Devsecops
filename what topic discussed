@@ -13,3 +13,20 @@ Progress Check: Vikas checked in with multiple participants including Apoorva, R
 HTTPS Check: Rita kumari mentioned checking HTTPS settings.
 
 Overall, the meeting appears to be a hands-on technical session focused on setting up a DevSecOps CI/CD pipeline, covering token management, authentication, Docker containers, and security group configurations.
+Here is a summary of what has been covered in this meeting so far:
+
+The meeting is focused on DevSecOps CI/CD Pipeline Automation. The session appears to be a hands-on technical workshop where the instructor (Vikas from CloudDevOpsHub) is guiding participants through setting up and integrating various DevOps tools.
+
+Key activities discussed:
+
+Token Generation: Vikas walked participants through generating tokens (likely for SonarQube), giving them a name such as "sonar token," and saving them in a notepad for later use. Participants like Apurv, Rita, Uttam, and Amrut confirmed they completed this step.
+
+Jenkins Credentials Setup: The group moved into Jenkins to add credentials. Vikas navigated to Security, then Credentials, then Global, and selected "Add Credentials." The credential type chosen was "Secret Text" (not secret file). The secret value used was the SonarQube token generated earlier, with the ID and description both set to "sonar token."
+
+SonarQube and Jenkins Integration: The main goal of this segment was integrating SonarQube with Jenkins using the token as the connection credential between the two tools.
+
+Docker and Security Group: There was a brief side discussion where Abhijeet Patel mentioned that port 9000 was open in the security group, and Vikas confirmed the service was publicly available. There was also a mention of checking the container and verifying HTTP vs HTTPS access.
+
+Participant Engagement: Throughout the session, Vikas encouraged participants to follow along and complete each step on their own systems.
+
+In short, the meeting is a live DevSecOps training session where participants are setting up a CI/CD pipeline, currently focused on integrating SonarQube with Jenkins using secret token credentials.
