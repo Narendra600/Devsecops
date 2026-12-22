@@ -1,0 +1,29 @@
+Based on the meeting discussion, here are the Jenkins configuration options that were used or discussed:
+
+Credentials Configuration:
+Navigate to: Manage Jenkins > Security > Credentials > Global
+Add Credentials option was used
+"Secret Text" type was selected (not Secret File)
+A Sonar Token was added with:
+ID: sonar-token
+Description: sonar-token
+Secret: the token generated from SonarQube
+System Configuration:
+Navigate to: Manage Jenkins > Configure System (Manage System)
+SonarQube Server section was configured here
+Added SonarQube server with:
+Name: sonar (only the name, no extra characters)
+Server URL: SonarQube server IP address (without trailing slash)
+Pipeline/Job Creation:
+Created a new Pipeline job
+Named it CI/CD
+Pasted the raw pipeline code from the provided source
+Built the pipeline after saving
+SonarQube Webhook (configured from SonarQube side to connect with Jenkins):
+Go to SonarQube Admin > Configuration > Webhooks
+Create a webhook named "Jenkins"
+URL format used: http://:8080/sonar (with the Jenkins IP address)
+Token Integration:
+The token generated in SonarQube was saved into Jenkins credentials
+This token was used to integrate SonarQube with Jenkins pipeline
+These were the main Jenkins configuration points discussed during the session.
