@@ -1,0 +1,28 @@
+Here are the key Questions and Answers based on the session:
+
+Q1: What tool was being configured for token generation?
+A1: SonarQube was being configured, and a token was generated from it to be used for integration with Jenkins.
+
+Q2: Where was the SonarQube token saved in Jenkins?
+A2: The SonarQube token was saved in Jenkins under Manage Jenkins > Security > Credentials > Global, as a "Secret Text" type credential with the ID and description named "sonar-token".
+
+Q3: Why was the token being added to Jenkins credentials?
+A3: The token was added so that Jenkins pipeline could call and use it for SonarQube integration during the CI/CD pipeline execution.
+
+Q4: What type of credential was selected for the SonarQube token in Jenkins?
+A4: "Secret Text" was selected as the credential type (not secret file).
+
+Q5: What was configured in SonarQube after the token was saved?
+A5: A Webhook was configured in SonarQube under Admin > Webhooks > Create, where the Jenkins URL was provided so that SonarQube could communicate back to Jenkins.
+
+Q6: What issue did one participant face with port 9000?
+A6: Abhijeet Patel mentioned that SonarQube was running on port 9000, and the security group needed to have port 9000 open (TCP) to make it publicly accessible.
+
+Q7: What is the importance of the ID name given to credentials in Jenkins?
+A7: The ID name given to credentials in Jenkins is important because the pipeline code references that exact ID name. If the name is different, it needs to be updated in the pipeline code as well.
+
+Q8: What was the webhook name set to in SonarQube?
+A8: The webhook was named "Jenkins" and the Jenkins server URL was provided in the webhook configuration.
+
+Q9: What was the overall goal of this session activity?
+A9: The overall goal was to integrate SonarQube with Jenkins as part of building a DevSecOps CI/CD pipeline automation setup.
