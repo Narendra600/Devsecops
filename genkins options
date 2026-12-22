@@ -27,3 +27,18 @@ Token Integration:
 The token generated in SonarQube was saved into Jenkins credentials
 This token was used to integrate SonarQube with Jenkins pipeline
 These were the main Jenkins configuration points discussed during the session.
+
+
+Here is a step-by-step summary of the configurations done in the meeting:
+
+SonarQube Token Generation: A token was generated in SonarQube by going to Admin/Users, then navigating to the Token page. The token was named "sonar token" and saved in a notepad for later use.
+
+Jenkins Credentials Setup: In Jenkins, the team navigated to Manage Jenkins, then Security, then Credentials, and clicked on Global. A new credential was added using the "Secret Text" option. The secret text used was the SonarQube token generated earlier. The ID and description were both set as "sonar token". This allows the pipeline to reference the token by its ID.
+
+SonarQube Webhook Configuration: In SonarQube, the team went to Admin, then Webhooks, and clicked on Create. A new webhook was created with the name "Jenkins". The URL was set to the Jenkins server IP address followed by the SonarQube webhook path. This webhook enables SonarQube to communicate back to Jenkins after analysis.
+
+SonarQube Server Configuration in Jenkins: In Jenkins, the team went to Manage Jenkins, then Configure System (System Configuration). They scrolled down to find the SonarQube Server section. A new SonarQube server was added with the name "sonar" and the Server URL was set to the SonarQube server IP address. The SonarQube token credential saved earlier was linked here. No trailing slash was added to the URL. The configuration was saved.
+
+Job/Pipeline Creation: After completing all the above configurations, the team moved on to creating a Jenkins pipeline job. The plan was to take the developer application code and run it through the pipeline, with an option to include or exclude Trivy for security scanning.
+
+In summary, the session covered integrating SonarQube with Jenkins by generating and storing a token, setting up a webhook in SonarQube pointing to Jenkins, configuring the SonarQube server details inside Jenkins, and finally preparing to create a pipeline job to run the application code.
