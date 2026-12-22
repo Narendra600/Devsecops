@@ -1,0 +1,15 @@
+Based on the meeting context, here are the main topics that were discussed:
+
+Token Generation: Vikas guided participants on how to generate and save tokens, including navigating to the token page and saving the token in a notepad.
+
+User Authentication: There was a discussion about admin username and password setup, including password reset procedures. The default credentials mentioned were admin/admin.
+
+Docker and Container Setup: Vikas asked participants to check Docker and container configurations, emphasizing it as an important step.
+
+Security Group and Port Configuration: Abhijeet Patel raised a question about port 9000 not being open in the security group, and Vikas confirmed that it should be publicly available.
+
+Progress Check: Vikas checked in with multiple participants including Apoorva, Rita, Uttam, and Amrut to confirm if they had completed their tasks.
+
+HTTPS Check: Rita kumari mentioned checking HTTPS settings.
+
+Overall, the meeting appears to be a hands-on technical session focused on setting up a DevSecOps CI/CD pipeline, covering token management, authentication, Docker containers, and security group configurations.
