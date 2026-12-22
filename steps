@@ -1,0 +1,40 @@
+Here is a summary of the session with key commands covered:
+
+The session focused on setting up a DevSecOps CI/CD pipeline. Below is a structured summary with commands:
+
+CONCEPT OVERVIEW
+Vikas explained the difference between DevOps and DevSecOps, emphasizing security tools integrated into the pipeline. Two main tools introduced:
+Trivy: for Docker image scanning
+SonarQube: for code scanning
+GitLeaks: for detecting leaked secrets/passwords in code
+Checkov: for Infrastructure as Code (Terraform) security validation
+AWS INSTANCE SETUP
+Created an Ubuntu EC2 instance (T2 Large, 30GB storage)
+Opened inbound ports: 25 (SMTP), 80, 8080 (Jenkins), 9000 (SonarQube), 5000 (Frontend), 3000 (App)
+CONNECTING TO VM
+Used MobaXterm with SSH, public IP, and PEM key
+Logged in as Ubuntu user, then switched to root
+CODE DOWNLOAD
+Command: git clone
+Command: cd three-tier (project directory)
+
+GIVING EXECUTE PERMISSIONS TO ALL SCRIPTS
+Command: chmod +x *.sh
+
+JENKINS INSTALLATION
+
+Installed Java first (3 commands from Jenkins official page)
+Installed Jenkins (LTS release commands)
+Accessed Jenkins at: http://:8080
+Unlocked Jenkins using: cat
+Installed suggested plugins
+DOCKER INSTALLATION
+Command: ./second_docker.sh
+
+USER PERMISSIONS FOR DOCKER
+Command: ./third.sh (adds Jenkins/Ubuntu user to Docker group)
+
+TRIVY INSTALLATION
+Command: ./fourth.sh (automated Trivy installation script)
+
+The session was hands-on, with students following along on their own AWS instances. Vikas emphasized repeating the CICD pipeline at least 2-3 times for better understanding.
