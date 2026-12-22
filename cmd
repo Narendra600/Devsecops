@@ -6,7 +6,7 @@
 
     4  ls
 
-    5  chmod +x *.sh
+    5  chmod +x *.sh                                (Give execute permission to all files ending with .sh in the current directory.)
 
     6  ls
 
