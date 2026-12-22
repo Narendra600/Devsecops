@@ -21,7 +21,8 @@
   
    
    11  echo "deb [signed-by=/etc/apt/keyrings/jenkins-keyring.asc]"   https://pkg.jenkins.io/debian-stable binary/ | sudo tee   /etc/apt/sources.list.d/jenkins.list > /dev/null
-
+(This command adds the official Jenkins software repository to Ubuntu's APT sources, so you can install and update Jenkins using apt.)
+  
    12  sudo apt update
 
    13  sudo apt install jenkins
