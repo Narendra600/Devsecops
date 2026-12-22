@@ -46,6 +46,38 @@
    22  cat /var/lib/jenkins/secrets/initialAdminPassword
 
    23  history
+   24  docker login -u vikas4cloud
+   25  docker exec -it mysql_db mysql -u root -p
+   26  history
+
+
+
+docker exec -it mysql_db mysql -u root -p
+ 
+ 
+ docker
+ exec -it 
+ mysql_db 
+ mysql -u root 
+ -p
+ 
+# Enter password: rootpass when prompted
+
+
+
+USE devops_exam;                         -- Use your application database
+
+SHOW TABLES;                           -- Show all tables
+
+DESCRIBE results;                               -- View the structure of your results table
+
+SELECT * FROM results;                             -- View all exam results
+
+SELECT * FROM results ORDER BY score DESC;                     -- View results sorted by score (highest first)
+
+SELECT AVG(score) FROM results;                 -- View average score
+
+SELECT COUNT(*) FROM results;                     -- View number of submissions
 
 
 
