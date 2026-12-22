@@ -11,7 +11,35 @@ Docker API,
 docker-build-step,
 
 Pipeline stage view
+Here is a summary of the Jenkins setup and configuration with Docker covered in the session:
 
+Jenkins Installation:
+Vikas first opened the required ports on the AWS EC2 instance security group, including port 8080 for Jenkins, 9000 for SonarQube, 5000 and 3000 for applications, and 25 for SMTP. After that, Java was installed on the VM using official commands, followed by Jenkins installation using the long-term support release commands from the Jenkins official page.
+
+Once Jenkins was installed, the public IP of the VM was accessed on port 8080 in the browser to confirm Jenkins was running. The initial admin password was retrieved using the CAT command, pasted into Jenkins, and suggested plugins were installed. A new admin user was created with username "admin" and email admin@gmail.com.
+
+Docker Installation:
+Docker was installed using a pre-written script (second script from the cloned GitHub repository). After installation, the Jenkins user and other users were given Docker write access using the third script. Docker login was also performed from the terminal using the Docker Hub credentials (username vikas4cloud), and login was confirmed as successful.
+
+SonarQube Setup:
+SonarQube was installed as a Docker container using the sonarqube community edition image with port mapping on 9000. Default credentials admin/admin were used to log in, and the password was reset afterward.
+
+Plugin Installation in Jenkins:
+The following plugins were installed via Manage Jenkins > Plugins > Available Plugins:
+
+SonarQube Scanner
+Docker
+Docker Common
+Docker Pipeline
+Docker API
+Docker Buildstep
+Pipeline Stage View
+After plugin installation, Jenkins was restarted.
+
+Tools Configuration in Jenkins:
+Under Manage Jenkins > Tools, SonarQube Scanner was configured with the name "sonar-scanner" and version 7.1.0, with automatic installation enabled. Docker was also configured with automatic installation set to the latest version.
+
+Vikas emphasized that the names given in the tools configuration must match exactly with what is used in the pipeline scripts, otherwise the pipeline will fail.
 
 
 
