@@ -17,7 +17,9 @@
     9  java -version
 
    10  sudo wget -O /etc/apt/keyrings/jenkins-keyring.asc   https://pkg.jenkins.io/debian-stable/jenkins.io-2026.key
-
+(This command downloads the Jenkins GPG signing key and saves it in the Linux system's APT keyrings directory. This key helps Ubuntu verify that Jenkins packages come from a trusted source.)
+  
+   
    11  echo "deb [signed-by=/etc/apt/keyrings/jenkins-keyring.asc]"   https://pkg.jenkins.io/debian-stable binary/ | sudo tee   /etc/apt/sources.list.d/jenkins.list > /dev/null
 
    12  sudo apt update
