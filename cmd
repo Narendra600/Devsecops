@@ -1,0 +1,49 @@
+1  git clone https://github.com/CloudDevOpsHub/3tierapplicationdeplyDevSecOps.git
+
+    2  ls
+
+    3  cd 3tierapplicationdeplyDevSecOps/
+
+    4  ls
+
+    5  chmod +x *.sh
+
+    6  ls
+
+    7  sudo apt update
+
+    8  sudo apt install fontconfig openjdk-21-jre
+
+    9  java -version
+
+   10  sudo wget -O /etc/apt/keyrings/jenkins-keyring.asc   https://pkg.jenkins.io/debian-stable/jenkins.io-2026.key
+
+   11  echo "deb [signed-by=/etc/apt/keyrings/jenkins-keyring.asc]"   https://pkg.jenkins.io/debian-stable binary/ | sudo tee   /etc/apt/sources.list.d/jenkins.list > /dev/null
+
+   12  sudo apt update
+
+   13  sudo apt install jenkins
+
+   14  cat /var/lib/jenkins/secrets/initialAdminPassword
+
+   15  ls
+
+   16  ./2nd-Docker.sh
+
+   17  ./3rd-Adduser+python.sh
+
+   18  ./4th-Trivy.sh
+
+   19  ./5th-DockerScout.sh
+
+   20  ls
+
+   21  docker run -d --name sonar -p 9000:9000 sonarqube:lts-community
+
+   22  cat /var/lib/jenkins/secrets/initialAdminPassword
+
+   23  history
+
+
+
+
