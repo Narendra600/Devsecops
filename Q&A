@@ -26,3 +26,6 @@ A8: The webhook was named "Jenkins" and the Jenkins server URL was provided in t
 
 Q9: What was the overall goal of this session activity?
 A9: The overall goal was to integrate SonarQube with Jenkins as part of building a DevSecOps CI/CD pipeline automation setup.
+
+
+sonar qube id & password admin admin
