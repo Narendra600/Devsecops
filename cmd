@@ -79,6 +79,19 @@ SELECT AVG(score) FROM results;                 -- View average score
 
 SELECT COUNT(*) FROM results;                     -- View number of submissions
 
+install these plugin-
+SonarQube scanner,
 
+Docker,
+
+Docker Commons,
+
+Docker Pipeline,
+
+Docker API,
+
+docker-build-step,
+
+Pipeline stage view
 
 
