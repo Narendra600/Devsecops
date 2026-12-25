@@ -27,6 +27,7 @@ echo "deb [signed-by=/etc/apt/keyrings/jenkins-keyring.asc]" \
 sudo apt update
 sudo apt install jenkins
   
+   paste the public url open jenkins and install these plugins
    
    
    
