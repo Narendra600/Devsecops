@@ -29,7 +29,21 @@ sudo apt install jenkins
   
    paste the public url open jenkins and install these plugins
    
-   
+   install these plugin-
+SonarQube scanner,
+
+Docker,
+
+Docker Commons,
+
+Docker Pipeline,
+
+Docker API,
+
+docker-build-step,
+
+Pipeline stage view
+
    
    10  sudo wget -O /etc/apt/keyrings/jenkins-keyring.asc   https://pkg.jenkins.io/debian-stable/jenkins.io-2026.key
 (This command downloads the Jenkins GPG signing key and saves it in the Linux system's APT keyrings directory. This key helps Ubuntu verify that Jenkins packages come from a trusted source.)
