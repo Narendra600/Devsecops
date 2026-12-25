@@ -1,16 +1,4 @@
-SonarQube scanner,
 
-Docker,
-
-Docker Commons,
-
-Docker Pipeline,
-
-Docker API,
-
-docker-build-step,
-
-Pipeline stage view
 Here is a summary of the Jenkins setup and configuration with Docker covered in the session:
 
 Jenkins Installation:
