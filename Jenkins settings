@@ -1,1 +1,4 @@
-
+In summary, the session covered integrating SonarQube with Jenkins by generating and storing a token, setting up a webhook in SonarQube pointing to Jenkins, configuring the SonarQube server details inside Jenkins, and finally preparing to create a pipeline job to run the application code.
+soanrqube scanner installation step    manage jenkins>tools>add sonarqube scanner  and give name sonar-scanner latest version 7.1.0
+docker installation step                manage jenkins>tools>docker installation and give name docker and latest
+docker hub credential configuration     manage>credentials>security>credentials>global>add credential>id docker description docker and docker hub id and pawssord your
